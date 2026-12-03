@@ -1,0 +1,4 @@
+#!/bin/sh
+# Lanzador de DMSS Linux
+DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+cd "$DIR" && exec "$DIR/.venv/bin/python" -m dmss_linux "$@"

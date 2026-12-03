@@ -1,0 +1,3 @@
+av>=12
+zxing-cpp>=2.2
+pillow>=10
