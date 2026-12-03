@@ -3,6 +3,17 @@
 Visor de escritorio para cámaras y NVR/DVR Dahua (y cualquier cámara RTSP), inspirado en DMSS.
 Hecho con PyQt6 + PyAV (FFmpeg incluido en el paquete pip; no requiere VLC ni FFmpeg del sistema).
 
+![Vista en vivo: mosaico de 4 cámaras](docs/preview-live.png)
+
+<details>
+<summary>Reproducción de grabaciones con línea de tiempo</summary>
+
+![Reproducción: 4 canales sincronizados y línea de tiempo por tipo de grabación](docs/preview-playback.png)
+
+</details>
+
+<sub>Capturas con datos de demostración, generadas con `.venv/bin/python tools/screenshot.py`.</sub>
+
 ## Instalación
 
 ```sh
